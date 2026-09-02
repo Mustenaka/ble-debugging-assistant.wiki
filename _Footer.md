@@ -1,0 +1,1 @@
+适用版本 **0.2.0** · 文档更新 **2026-09-02** · [项目仓库](https://github.com/Mustenaka/ble-debugging-assistant) · [说明书源稿](https://github.com/Mustenaka/ble-debugging-assistant/blob/0f5b49beacd053729a2ad76c3a9caee8a424cbdd/docs/USER_GUIDE_zh.md)
